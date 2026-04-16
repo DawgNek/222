@@ -1,0 +1,117 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "projects": "プロジェクト",
+    "skills": "スキル",
+    "gallery": "ギャラリー",
+    "blog": "ブログ",
+    "favorites": "お気に入り",
+    "about": "私について",
+    "nuoitoi": "Nuôi Tôi"
+  },
+  "hero": {
+    "greeting": "こんにちは、私は",
+    "name": "Shy Portfolio",
+    "subtitle": "美しいものを創るドリーマー",
+    "intro": "フロントエンド開発者 & クリエイティブな魂。芸術とコードが出会うエレガントなデジタル体験を創ります。",
+    "cta": "私の世界を探索する",
+    "scrollHint": "スクロールして発見"
+  },
+  "sections": {
+    "featuredProjects": "注目プロジェクト",
+    "featuredProjectsSubtitle": "心に近い作品セレクション",
+    "skills": "私のクラフト",
+    "skillsSubtitle": "愛用する技術とツール",
+    "gallery": "ビジュアルガーデン",
+    "gallerySubtitle": "レンズを通して捉えた瞬間",
+    "timeline": "私の旅",
+    "timelineSubtitle": "これまでのストーリー..."
+  },
+  "projects": {
+    "title": "プロジェクト",
+    "subtitle": "各プロジェクトはストーリーを語る",
+    "filter": {
+      "all": "全て",
+      "web": "ウェブ",
+      "design": "デザイン",
+      "mobile": "モバイル"
+    },
+    "viewLive": "ライブ表示",
+    "viewCode": "ソースコード"
+  },
+  "skills": {
+    "title": "スキル",
+    "subtitle": "精度と情熱で創作する",
+    "frontend": "フロントエンド",
+    "backend": "バックエンド",
+    "tools": "ツール",
+    "design": "デザイン"
+  },
+  "gallery": {
+    "title": "ギャラリー",
+    "subtitle": "すべてのフレームに見つかる美しさ"
+  },
+  "blog": {
+    "title": "ブログ",
+    "subtitle": "思考、物語、アイデア",
+    "readMore": "続きを読む",
+    "search": "記事を検索...",
+    "minRead": "分で読める"
+  },
+  "favorites": {
+    "title": "お気に入り",
+    "subtitle": "私にインスピレーションを与えるもの",
+    "filter": {
+      "all": "全て",
+      "music": "音楽",
+      "books": "本",
+      "films": "映画",
+      "places": "場所"
+    }
+  },
+  "timeline": {
+    "items": [
+      {
+        "year": "2019",
+        "title": "初めてのコード",
+        "desc": "好奇心と驚きでウェブ開発の旅を始めました。"
+      },
+      {
+        "year": "2020",
+        "title": "デザインの発見",
+        "desc": "UI/UXデザインとビジュアルストーリーテリングの芸術に恋しました。"
+      },
+      {
+        "year": "2021",
+        "title": "初めてのフリーランスプロジェクト",
+        "desc": "写真家への美しいポートフォリオという最初のクライアントプロジェクトを完成しました。"
+      },
+      {
+        "year": "2022",
+        "title": "オープンソース貢献者",
+        "desc": "オープンソースプロジェクトと開発者コミュニティへの貢献を始めました。"
+      },
+      {
+        "year": "2023",
+        "title": "クリエイティブスタジオ",
+        "desc": "コードとアートを融合した自分のクリエイティブスタジオを設立しました。"
+      },
+      {
+        "year": "2024",
+        "title": "成長と開花",
+        "desc": "学び続け、創造し、美しいデジタル体験で他者を鼓舞しています。"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "一ピクセルずつ美しさを創る。",
+    "rights": "全著作権所有。"
+  },
+  "theme": {
+    "day": "昼",
+    "night": "夜"
+  },
+  "music": {
+    "toggle": "音楽"
+  }
+}

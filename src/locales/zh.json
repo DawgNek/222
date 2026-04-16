@@ -1,0 +1,117 @@
+{
+  "nav": {
+    "home": "首页",
+    "projects": "项目",
+    "skills": "技能",
+    "gallery": "画廊",
+    "blog": "博客",
+    "favorites": "收藏",
+    "about": "关于我",
+    "nuoitoi": "Nuôi Tôi"
+  },
+  "hero": {
+    "greeting": "你好，我是",
+    "name": "Shy Portfolio",
+    "subtitle": "一位创造美好事物的梦想家",
+    "intro": "前端开发者与创意灵魂。我打造艺术与代码相遇的优雅数字体验。",
+    "cta": "探索我的世界",
+    "scrollHint": "向下滚动探索"
+  },
+  "sections": {
+    "featuredProjects": "精选项目",
+    "featuredProjectsSubtitle": "我最珍爱的作品选集",
+    "skills": "我的技艺",
+    "skillsSubtitle": "我喜欢使用的技术与工具",
+    "gallery": "视觉花园",
+    "gallerySubtitle": "通过镜头捕捉的瞬间",
+    "timeline": "我的旅程",
+    "timelineSubtitle": "迄今为止的故事..."
+  },
+  "projects": {
+    "title": "项目",
+    "subtitle": "每个项目都讲述一个故事",
+    "filter": {
+      "all": "全部",
+      "web": "网页",
+      "design": "设计",
+      "mobile": "移动端"
+    },
+    "viewLive": "查看演示",
+    "viewCode": "源代码"
+  },
+  "skills": {
+    "title": "技能",
+    "subtitle": "以精准与热情创作",
+    "frontend": "前端",
+    "backend": "后端",
+    "tools": "工具",
+    "design": "设计"
+  },
+  "gallery": {
+    "title": "画廊",
+    "subtitle": "每一帧中发现的美"
+  },
+  "blog": {
+    "title": "博客",
+    "subtitle": "思想、故事与灵感",
+    "readMore": "阅读更多",
+    "search": "搜索文章...",
+    "minRead": "分钟阅读"
+  },
+  "favorites": {
+    "title": "收藏",
+    "subtitle": "激励我的事物",
+    "filter": {
+      "all": "全部",
+      "music": "音乐",
+      "books": "书籍",
+      "films": "电影",
+      "places": "地点"
+    }
+  },
+  "timeline": {
+    "items": [
+      {
+        "year": "2019",
+        "title": "第一行代码",
+        "desc": "带着好奇与惊奇开始了我的网页开发之旅。"
+      },
+      {
+        "year": "2020",
+        "title": "设计发现",
+        "desc": "爱上了UI/UX设计与视觉叙事艺术。"
+      },
+      {
+        "year": "2021",
+        "title": "第一个自由职业项目",
+        "desc": "为摄影师交付了我的第一个客户项目。"
+      },
+      {
+        "year": "2022",
+        "title": "开源贡献者",
+        "desc": "开始为开源项目和开发者社区做贡献。"
+      },
+      {
+        "year": "2023",
+        "title": "创意工作室",
+        "desc": "创立了自己的创意工作室，将代码与艺术融合。"
+      },
+      {
+        "year": "2024",
+        "title": "成长与绽放",
+        "desc": "继续学习、创作，用美丽的数字体验启发他人。"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "一个像素一个像素地创造美。",
+    "rights": "版权所有。"
+  },
+  "theme": {
+    "day": "白天",
+    "night": "夜晚"
+  },
+  "music": {
+    "toggle": "音乐"
+  }
+}

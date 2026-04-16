@@ -1,0 +1,117 @@
+{
+  "nav": {
+    "home": "Trang Chủ",
+    "projects": "Dự Án",
+    "skills": "Kỹ Năng",
+    "gallery": "Thư Viện",
+    "blog": "Blog",
+    "favorites": "Yêu Thích",
+    "about": "Về Tôi",
+    "nuoitoi": "Nuôi Tôi"
+  },
+  "hero": {
+    "greeting": "Xin chào, tôi là",
+    "name": "Shy Portfolio",
+    "subtitle": "Một người mộng mơ tạo ra những điều tươi đẹp",
+    "intro": "Nhà phát triển frontend & tâm hồn sáng tạo. Tôi tạo ra những trải nghiệm kỹ thuật số thanh lịch nơi nghệ thuật gặp gỡ lập trình.",
+    "cta": "Khám Phá Thế Giới Của Tôi",
+    "scrollHint": "Cuộn xuống để khám phá"
+  },
+  "sections": {
+    "featuredProjects": "Dự Án Nổi Bật",
+    "featuredProjectsSubtitle": "Những công trình tôi yêu thích nhất",
+    "skills": "Kỹ Năng Của Tôi",
+    "skillsSubtitle": "Các công nghệ và công cụ tôi yêu thích",
+    "gallery": "Vườn Hình Ảnh",
+    "gallerySubtitle": "Những khoảnh khắc qua ống kính của tôi",
+    "timeline": "Hành Trình Của Tôi",
+    "timelineSubtitle": "Câu chuyện cho đến nay..."
+  },
+  "projects": {
+    "title": "Dự Án",
+    "subtitle": "Mỗi dự án kể một câu chuyện",
+    "filter": {
+      "all": "Tất Cả",
+      "web": "Web",
+      "design": "Thiết Kế",
+      "mobile": "Mobile"
+    },
+    "viewLive": "Xem Trực Tiếp",
+    "viewCode": "Mã Nguồn"
+  },
+  "skills": {
+    "title": "Kỹ Năng",
+    "subtitle": "Tạo ra với sự chính xác và đam mê",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Công Cụ",
+    "design": "Thiết Kế"
+  },
+  "gallery": {
+    "title": "Thư Viện Ảnh",
+    "subtitle": "Vẻ đẹp trong mỗi khung hình"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Suy nghĩ, câu chuyện và ý tưởng",
+    "readMore": "Đọc Thêm",
+    "search": "Tìm kiếm bài viết...",
+    "minRead": "phút đọc"
+  },
+  "favorites": {
+    "title": "Yêu Thích",
+    "subtitle": "Những điều truyền cảm hứng cho tôi",
+    "filter": {
+      "all": "Tất Cả",
+      "music": "Âm Nhạc",
+      "books": "Sách",
+      "films": "Phim",
+      "places": "Địa Điểm"
+    }
+  },
+  "timeline": {
+    "items": [
+      {
+        "year": "2019",
+        "title": "Dòng Code Đầu Tiên",
+        "desc": "Bắt đầu hành trình phát triển web với sự tò mò và kỳ diệu."
+      },
+      {
+        "year": "2020",
+        "title": "Khám Phá Thiết Kế",
+        "desc": "Yêu thích UI/UX và nghệ thuật kể chuyện bằng hình ảnh."
+      },
+      {
+        "year": "2021",
+        "title": "Dự Án Freelance Đầu Tiên",
+        "desc": "Hoàn thành dự án đầu tiên cho khách hàng - một portfolio đẹp cho nhiếp ảnh gia."
+      },
+      {
+        "year": "2022",
+        "title": "Đóng Góp Open Source",
+        "desc": "Bắt đầu đóng góp cho các dự án mã nguồn mở và cộng đồng lập trình viên."
+      },
+      {
+        "year": "2023",
+        "title": "Studio Sáng Tạo",
+        "desc": "Thành lập studio sáng tạo của riêng mình, kết hợp code và nghệ thuật."
+      },
+      {
+        "year": "2024",
+        "title": "Phát Triển & Nở Rộ",
+        "desc": "Tiếp tục học hỏi, sáng tạo và truyền cảm hứng với những trải nghiệm kỹ thuật số tươi đẹp."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Tạo ra vẻ đẹp, từng pixel một.",
+    "rights": "Đã đăng ký bản quyền."
+  },
+  "theme": {
+    "day": "Ban Ngày",
+    "night": "Ban Đêm"
+  },
+  "music": {
+    "toggle": "Nhạc"
+  }
+}

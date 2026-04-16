@@ -1,0 +1,117 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "skills": "Skills",
+    "gallery": "Gallery",
+    "blog": "Blog",
+    "favorites": "Favorites",
+    "about": "About",
+    "nuoitoi": "Nuôi Tôi"
+  },
+  "hero": {
+    "greeting": "Hello, I am",
+    "name": "Shy Portfolio",
+    "subtitle": "A dreamer who creates beautiful things",
+    "intro": "Frontend developer & creative soul. I craft elegant digital experiences where art meets code.",
+    "cta": "Explore My World",
+    "scrollHint": "Scroll to discover"
+  },
+  "sections": {
+    "featuredProjects": "Featured Projects",
+    "featuredProjectsSubtitle": "A selection of works close to my heart",
+    "skills": "My Craft",
+    "skillsSubtitle": "Technologies and tools I love working with",
+    "gallery": "Visual Garden",
+    "gallerySubtitle": "Moments captured through my lens",
+    "timeline": "My Journey",
+    "timelineSubtitle": "The story so far..."
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Each project tells a story",
+    "filter": {
+      "all": "All",
+      "web": "Web",
+      "design": "Design",
+      "mobile": "Mobile"
+    },
+    "viewLive": "View Live",
+    "viewCode": "Source Code"
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Crafting with precision and passion",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Tools",
+    "design": "Design"
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "Beauty found in every frame"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Thoughts, stories and ideas",
+    "readMore": "Read More",
+    "search": "Search articles...",
+    "minRead": "min read"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "subtitle": "Things that inspire me",
+    "filter": {
+      "all": "All",
+      "music": "Music",
+      "books": "Books",
+      "films": "Films",
+      "places": "Places"
+    }
+  },
+  "timeline": {
+    "items": [
+      {
+        "year": "2019",
+        "title": "First Line of Code",
+        "desc": "Began my journey into web development with curiosity and wonder."
+      },
+      {
+        "year": "2020",
+        "title": "Design Discovery",
+        "desc": "Fell in love with UI/UX design and the art of visual storytelling."
+      },
+      {
+        "year": "2021",
+        "title": "First Freelance Project",
+        "desc": "Delivered my first client project — a beautiful portfolio for a photographer."
+      },
+      {
+        "year": "2022",
+        "title": "Open Source Contributor",
+        "desc": "Started contributing to open source projects and the developer community."
+      },
+      {
+        "year": "2023",
+        "title": "Creative Studio",
+        "desc": "Founded my own creative studio, blending code and art together."
+      },
+      {
+        "year": "2024",
+        "title": "Growing & Blooming",
+        "desc": "Continuing to learn, create, and inspire others with beautiful digital experiences."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Crafting beauty, one pixel at a time.",
+    "rights": "All rights reserved."
+  },
+  "theme": {
+    "day": "Day",
+    "night": "Night"
+  },
+  "music": {
+    "toggle": "Music"
+  }
+}
